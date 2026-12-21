@@ -1,12 +1,25 @@
-# React + Vite
+# Cadastro de Usuários | Front-end React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Interface de estudo para praticar formulários, navegação e integração com uma API de usuários. Este repositório contém o front-end, não o banco de dados nem o servidor.
 
-Currently, two official plugins are available:
+| Tela | Fluxo implementado |
+| --- | --- |
+| `/` | Envia nome, idade e e-mail via `POST /usuarios`. |
+| `/lista-de-usuarios` | Lista registros via `GET /usuarios`; exclui via `DELETE /usuarios/{id}` e atualiza a lista após o pedido. |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+O código não oferece edição nem autenticação. A tela de cadastro não exibe confirmação ao usuário nesta versão.
 
-## Expanding the ESLint configuration
+## Tecnologias e execução
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, Vite 7, React Router, styled-components e Axios. Em ambiente Node.js 22.12+ com npm:
+
+```bash
+npm ci
+npm run dev
+```
+
+Abra o endereço que o Vite mostrar. A [demonstração da interface](https://project-cadastro-de-usuarios.vercel.app) não comprova o funcionamento do cadastro.
+
+**Limitação da versão atual:** a URL em [src/services/api.js](src/services/api.js) aponta para o painel da Vercel, não para um endpoint JSON. É possível abrir a interface, mas cadastrar, listar e excluir exigem uma URL pública de API compatível ou uma API local, configurada no cliente. Use dados fictícios de teste.
+
+**Licença:** consulte o [arquivo do projeto](LICENSE).
