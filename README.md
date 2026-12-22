@@ -23,3 +23,7 @@ Abra o endereço que o Vite mostrar. A [demonstração da interface](https://pro
 **Limitação da versão atual:** a URL em [src/services/api.js](src/services/api.js) aponta para o painel da Vercel, não para um endpoint JSON. É possível abrir a interface, mas cadastrar, listar e excluir exigem uma URL pública de API compatível ou uma API local, configurada no cliente. Use dados fictícios de teste.
 
 **Licença:** consulte o [arquivo do projeto](LICENSE).
+
+## Projeto relacionado
+
+[API Node.js e banco de dados](https://github.com/diegovieiradv/cadastro-usuarios-api). A integração publicada não foi validada de ponta a ponta; use ambiente de teste e dados fictícios.
